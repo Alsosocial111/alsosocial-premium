@@ -48,8 +48,7 @@
     const attributes = {
       "agent-id": "agent_1001m8k41h0ve74rm99tk0xk6ceg",
       layout: "page",
-      "avatar-orb-color-1": "#fff900",
-      "avatar-orb-color-2": "#837d00",
+      "avatar-image-url": "/assets/assistant-ghost.png",
       "show-conversation-id": "false",
       "syntax-highlight-theme": "dark",
       "markdown-link-allowed-hosts": "www.wealsosocial.com,wealsosocial.com",
@@ -111,6 +110,7 @@
   launcher.addEventListener("click", async () => {
     if (dialog.open) return;
     opening?.abort();
+    content.querySelector(tagName)?.remove();
     const { signal } = opening = new AbortController();
     message.textContent = "Connecting to Sam…";
     contactLink.hidden = true;
