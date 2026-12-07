@@ -27,6 +27,8 @@
 <meta property="og:site_name" content="AlsoSocial"/><meta property="og:type" content="website"/><meta property="og:title" content="AlsoSocial | Website Design, Digital Marketing & AI Automation"/><meta property="og:description" content="AlsoSocial builds websites, grows brands with Google Ads, Meta Ads and social media management, and automates businesses with AI."/><meta property="og:url" content="https://www.wealsosocial.com/"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.wealsosocial.com/#organization","name":"AlsoSocial","url":"https://www.wealsosocial.com/","description":"AlsoSocial builds websites, grows brands with Google Ads, Meta Ads and social media management, and automates businesses with AI.","email":"hello@wealsosocial.com","sameAs":["https://www.instagram.com/alsosocial/","https://www.linkedin.com/company/alsosocial"],"alternateName":"Also Social"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.wealsosocial.com/#website","name":"AlsoSocial","alternateName":["Also Social","wealsosocial.com"],"url":"https://www.wealsosocial.com/","publisher":{"@id":"https://www.wealsosocial.com/#organization"}}</script>
+<link rel="stylesheet" href="/assets/assistant-widget.css"/>
+<script src="/assets/assistant-widget.js" defer></script>
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="header"><div class="wrap header-inner"><a aria-label="AlsoSocial home" class="logo route" href="/"><span class="logo-also">Also</span><span class="logo-social">Social</span></a><nav aria-label="Main navigation" class="nav" id="navigation"><a class="route" data-page="home" href="/">Home</a><a class="route" data-page="services" href="/what-we-do/">What we do</a><a class="route" data-page="contact" href="/contact/">Contact</a></nav><a class="nav-cta route" href="/contact/#booking">Let’s talk <span><svg aria-hidden="true" class="arrow-svg" fill="none" height="17" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24" width="17"><path d="M5 19 19 5M5 5h14v14"></path></svg></span></a><button aria-controls="navigation" aria-expanded="false" aria-label="Open menu" class="menu">☰</button></div></header>
@@ -124,4 +126,37 @@ window.addEventListener('pointerup',()=>M.down=false);window.addEventListener('p
 function loop(now){raf=0;if(!visible||document.hidden)return;const dt=clamp((now-last)/1000,.001,.033);last=now;if(U>0){update(dt);draw()}raf=requestAnimationFrame(loop)}function start(){if(!raf&&visible&&!document.hidden){last=performance.now();raf=requestAnimationFrame(loop)}}
 new ResizeObserver(resize).observe(hero);new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible){resize();start()}else{cancelAnimationFrame(raf);raf=0}},{threshold:0}).observe(hero);document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0}else start()});reduced.addEventListener('change',()=>{G.surp=G.lift=G.liftv=0});resize();start();
 })();
-</script><noscript><style>.page{display:block}.menu{display:none}.nav{display:flex}</style><p class="wrap">Enable JavaScript to use the page navigation and enquiry form, or email <a href="mailto:hello@wealsosocial.com">hello@wealsosocial.com</a>.</p></noscript></body></html>
+</script><noscript><style>.page{display:block}.menu{display:none}.nav{display:flex}</style><p class="wrap">Enable JavaScript to use the page navigation and enquiry form, or email <a href="mailto:hello@wealsosocial.com">hello@wealsosocial.com</a>.</p></noscript><button id="as-assistant-launcher" class="as-assistant-launcher" type="button" aria-haspopup="dialog" aria-controls="as-assistant" aria-expanded="false" hidden>
+  <span class="as-assistant-icon" aria-hidden="true"></span><span>Ask Sam</span>
+</button>
+<dialog id="as-assistant" class="as-assistant-dialog" aria-labelledby="as-assistant-title">
+  <div class="as-assistant-header">
+    <span class="as-assistant-icon" aria-hidden="true"></span>
+    <div class="as-assistant-heading">
+      <h2 id="as-assistant-title">Ask Sam</h2>
+      <p>AlsoSocial’s AI assistant · Voice or chat</p>
+    </div>
+    <button class="as-assistant-close" type="button" aria-label="Close assistant" autofocus>&times;</button>
+  </div>
+  <div class="as-assistant-content">
+    <div class="as-assistant-status" role="status">
+      <p>Connecting to Sam…</p>
+      <a href="/contact/#booking" hidden>Use the contact form</a>
+    </div>
+  </div>
+  <div class="as-assistant-tiles" aria-hidden="true">
+    <span style="--as-x:-44px;--as-y:-21px;--as-turn:-8deg;--as-delay:110ms"></span>
+    <span style="--as-x:-14px;--as-y:-29px;--as-turn:6deg;--as-delay:68ms"></span>
+    <span style="--as-x:17px;--as-y:-32px;--as-turn:-6deg;--as-delay:68ms"></span>
+    <span style="--as-x:50px;--as-y:-19px;--as-turn:9deg;--as-delay:110ms"></span>
+    <span style="--as-x:-52px;--as-y:1px;--as-turn:10deg;--as-delay:92ms"></span>
+    <span style="--as-x:-13px;--as-y:12px;--as-turn:-6deg;--as-delay:31ms"></span>
+    <span style="--as-x:13px;--as-y:-9px;--as-turn:5deg;--as-delay:31ms"></span>
+    <span style="--as-x:55px;--as-y:4px;--as-turn:-9deg;--as-delay:92ms"></span>
+    <span style="--as-x:-49px;--as-y:24px;--as-turn:-9deg;--as-delay:110ms"></span>
+    <span style="--as-x:-18px;--as-y:27px;--as-turn:6deg;--as-delay:68ms"></span>
+    <span style="--as-x:20px;--as-y:32px;--as-turn:-5deg;--as-delay:68ms"></span>
+    <span style="--as-x:43px;--as-y:25px;--as-turn:8deg;--as-delay:110ms"></span>
+  </div>
+</dialog>
+</body></html>
